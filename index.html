@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Low Sky Games</title>
-<meta name="description" content="Low Sky Games — maker of Verdict: The Grey Eye, a narrative card game about keeping a settlement alive under a grey sky.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Low Sky Games — maker of Verdict: The Grey Eye, a narrative card game about keeping a settlement alive under a grey sky. Out now on iOS.">
 <style>
   :root { color-scheme: dark; }
   body { font-family: -apple-system, system-ui, sans-serif; background: #0E1113; color: #E8E4DA; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
@@ -16,7 +17,12 @@
   p { color: #8F8A7C; line-height: 1.6; margin: 0 0 36px; }
   .links a { color: #E8A33D; text-decoration: none; margin: 0 12px; font-size: 14px; }
   .links a:hover { text-decoration: underline; }
-  .soon { display: inline-block; border: 1px solid #2A3138; border-radius: 10px; padding: 10px 18px; color: #8F8A7C; font-size: 13px; letter-spacing: 2px; margin-bottom: 36px; }
+  .soon { display: inline-block; border: 1px solid #2A3138; border-radius: 10px; padding: 10px 18px; color: #8F8A7C; font-size: 13px; letter-spacing: 2px; margin: 0 6px 36px; }
+  a.soon { text-decoration: none; }
+  a.soon:hover { border-color: #E8A33D; color: #E8A33D; }
+  a.soon .cta { color: #E8A33D; }
+  .store { display: inline-block; border: 1px solid #E8A33D; border-radius: 10px; padding: 10px 18px; color: #E8A33D; font-size: 13px; letter-spacing: 2px; margin: 0 6px 36px; text-decoration: none; font-weight: 700; }
+  .store:hover { background: #E8A33D; color: #0E1113; }
   .game + .game { margin-top: 72px; padding-top: 56px; border-top: 1px solid #1C2126; }
   .honey h2 { color: #F0B242; }
   .honey .sub { color: #8F8A7C; }
@@ -24,18 +30,22 @@
 </head>
 <body>
 <main>
-  <svg class="rings" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="50" cy="50" r="34" stroke="#E8A33D" stroke-width="1.6" fill="none" opacity="0.32"/>
-    <circle cx="50" cy="50" r="23" stroke="#E8A33D" stroke-width="2.2" fill="none" opacity="0.58"/>
-    <circle cx="50" cy="50" r="12.5" stroke="#E8A33D" stroke-width="2.8" fill="none" opacity="0.9"/>
-    <circle cx="50" cy="50" r="4.2" fill="#E8A33D"/>
+  <svg class="rings" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+    <defs><clipPath id="undersun"><rect x="0" y="46.5" width="96" height="49.5"/></clipPath></defs>
+    <g stroke="#E8A33D" stroke-linecap="round" fill="none">
+      <line x1="18" y1="24" x2="78" y2="24" stroke-width="7"/>
+      <line x1="12" y1="40" x2="84" y2="40" stroke-width="7"/>
+      <line x1="11" y1="74" x2="85" y2="74" stroke-width="3.5"/>
+    </g>
+    <ellipse cx="48" cy="52" rx="14" ry="10" fill="#E8A33D" clip-path="url(#undersun)"/>
   </svg>
   <h1>Low Sky Games</h1>
   <section class="game">
     <h2>VERDICT</h2>
     <p class="sub">THE GREY EYE</p>
     <p>A narrative card game about keeping a settlement alive under a grey sky — and finding out why you keep waking up to do it again. Swipe, govern, die, remember.</p>
-    <span class="soon">COMING SOON · iOS &amp; ANDROID</span>
+    <a class="store" href="https://apps.apple.com/app/verdict-the-grey-eye/id6788869897">OUT NOW ON THE APP STORE</a>
+    <a class="soon" href="mailto:support@lowsky.games?subject=Verdict%20Android%20beta%20%E2%80%94%20add%20me%20as%20a%20tester&amp;body=Hi!%20I%27d%20like%20to%20help%20test%20Verdict%20on%20Android.%0A%0AMy%20Google%20account%20email%20(for%20the%20Play%20tester%20list)%3A%20%0ADevice%3A%20">ANDROID IN BETA · <span class="cta">BECOME A TESTER</span></a>
   </section>
   <section class="game honey">
     <h2>BIG HONEY</h2>
